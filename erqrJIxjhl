@@ -1,0 +1,11 @@
+import random
+
+names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+ages = [25, 30, 35, 40, 45]
+cities = ["New York", "Los Angeles", "Chicago", "Houston", "Miami"]
+
+name = random.choice(names)
+age = random.choice(ages)
+city = random.choice(cities)
+
+print(f"{name} is {age} years old and lives in {city}.")
